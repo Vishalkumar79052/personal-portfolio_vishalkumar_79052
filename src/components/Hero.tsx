@@ -7,9 +7,19 @@ import { Tilt3DCard, TechCube3D } from './Motion3D';
 import vishalPhoto from '../assets/images/635e4ccd-5b61-4527-8eae-cffca285e280.jpg';
 
 const DYNAMIC_ROLES = [
-  'AI & Full-Stack Developer',
-  'MERN Stack Engineer',
-  'LLM & Agentic Builder',
+  'Web Developer & Software Developer',
+  'MERN Stack · React.js & Node.js',
+  'AI & Full-Stack Solutions Builder',
+];
+
+const HEADLINE_ITEMS = [
+  'Web Developer',
+  'Software Developer',
+  'React.js',
+  'Node.js',
+  'MERN Stack',
+  'Building Modern Websites & Custom Software Solutions',
+  'Open to Freelance Projects',
 ];
 
 export default function Hero() {
@@ -82,12 +92,12 @@ export default function Hero() {
               )}
               <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-emerald-500 font-semibold">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Open to Opportunities
+                Open to Freelance Projects
               </span>
             </div>
 
             {/* Headline & Dynamic Rotating Role */}
-            <div className="space-y-2">
+            <div className="space-y-2.5">
               <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[var(--text-primary)] leading-[1.06]">
                 {JOSH_BIO.name}
               </h1>
@@ -108,13 +118,27 @@ export default function Hero() {
               </div>
             </div>
 
+            {/* Professional Headline Strip */}
+            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)] px-4 py-3 text-xs sm:text-[13px] font-medium leading-relaxed text-[var(--text-primary)]">
+              <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-2 gap-y-1">
+                {HEADLINE_ITEMS.map((item, idx) => (
+                  <span key={item} className="inline-flex items-center gap-2">
+                    <span>{item}</span>
+                    {idx < HEADLINE_ITEMS.length - 1 && (
+                      <span className="text-[var(--accent-text)] font-bold select-none">|</span>
+                    )}
+                  </span>
+                ))}
+              </div>
+            </div>
+
             <p className="max-w-2xl text-[15px] sm:text-base leading-relaxed text-[var(--text-secondary)]">
               {JOSH_BIO.tagline}
             </p>
 
             {/* Core Stack Badges */}
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-0.5 text-xs font-mono">
-              {['Node.js', 'React', 'LLM Agents', 'TypeScript', 'MongoDB'].map((tech, idx) => (
+              {['React.js', 'Node.js', 'MERN Stack', 'TypeScript', 'MongoDB', 'LLM Agents'].map((tech, idx) => (
                 <motion.span
                   key={tech}
                   initial={{ opacity: 0, y: 8 }}

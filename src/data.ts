@@ -2,8 +2,9 @@ import { ExperienceItem, ProjectItem, MosaicItem, CertificationItem, StatItem } 
 
 export const JOSH_BIO = {
   name: "Vishal Kumar",
-  role: "AI & Full-Stack Developer",
-  tagline: "Building high-performance, AI-powered web applications using Node.js, React, Express, and LLMs.",
+  role: "Web & Software Developer",
+  headline: "Web Developer | Software Developer | React.js | Node.js | MERN Stack | Building Modern Websites & Custom Software Solutions | Open to Freelance Projects",
+  tagline: "Building modern websites, AI-powered applications, and custom software solutions with React.js, Node.js, and the MERN Stack.",
   location: "Uttar Pradesh, India",
   email: "vishalcse340@gmail.com",
   phone: "+91 7905239681",
