@@ -59,13 +59,6 @@ export default function Header({ activeSection, mode, toggleMode }: HeaderProps)
       localStorage.removeItem('custom-resume');
       localStorage.removeItem('custom-resume-name');
     }
-
-    const link = document.createElement('a');
-    link.href = '/RenderCV_EngineeringResumes_2026 Update.pdf';
-    link.download = 'Vishal_Kumar_Resume.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
   };
 
   const navItems = [
@@ -231,9 +224,11 @@ export default function Header({ activeSection, mode, toggleMode }: HeaderProps)
           </button>
 
           {/* Resume Download */}
-          <motion.button
+          <motion.a
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.96 }}
+            href="/RenderCV_EngineeringResumes_2026%20Update.pdf"
+            download="Vishal_Kumar_Resume.pdf"
             onClick={handleDownloadResume}
             className="flex items-center gap-1.5 px-3 py-2 sm:px-4 rounded-xl accent-gradient-bg text-white text-[11px] font-bold uppercase tracking-wider shadow-md hover:opacity-95 cursor-pointer shrink-0"
             title="Download PDF Resume"
@@ -242,7 +237,7 @@ export default function Header({ activeSection, mode, toggleMode }: HeaderProps)
             <span>
               <span className="hidden sm:inline">Download </span>Resume
             </span>
-          </motion.button>
+          </motion.a>
         </div>
       </div>
 
