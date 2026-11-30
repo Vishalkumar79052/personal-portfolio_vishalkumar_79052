@@ -227,7 +227,7 @@ export default function Header({ activeSection, mode, toggleMode }: HeaderProps)
           <motion.a
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.96 }}
-            href="/RenderCV_EngineeringResumes_2026%20Update.pdf"
+            href="/vishalkumar-mern-resume.pdf"
             download="Vishal_Kumar_Resume.pdf"
             onClick={handleDownloadResume}
             className="flex items-center gap-1.5 px-3 py-2 sm:px-4 rounded-xl accent-gradient-bg text-white text-[11px] font-bold uppercase tracking-wider shadow-md hover:opacity-95 cursor-pointer shrink-0"

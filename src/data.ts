@@ -5,7 +5,7 @@ export const JOSH_BIO = {
   role: "Web & Software Developer",
   headline: "Web Developer | Software Developer | React.js | Node.js | MERN Stack | Building Modern Websites & Custom Software Solutions | Open to Freelance Projects",
   tagline: "Building modern websites, AI-powered applications, and custom software solutions with React.js, Node.js, and the MERN Stack.",
-  location: "Uttar Pradesh, India",
+  location: "Kanpur Nagar, Uttar Pradesh, India",
   email: "vishalcse340@gmail.com",
   phone: "+91 7905239681",
   whatsapp: "https://wa.me/918279688358",
@@ -21,7 +21,7 @@ export const JOSH_BIO = {
 };
 
 export const JOSH_STATS: StatItem[] = [
-  { value: "7.5", label: "B.Tech CGPA" },
+  { value: "7.0", label: "B.Tech CGPA" },
   { value: "10+", label: "Build Projects" },
   { value: "20+", label: "Certifications" }
 ];

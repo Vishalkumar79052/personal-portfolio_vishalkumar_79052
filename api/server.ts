@@ -23,40 +23,47 @@ Your tone should be professional, welcoming, highly competent, and smart. Keep y
 
 About Vishal Kumar:
 - Name: Vishal Kumar
-- Current Role: AI & Full-Stack Developer
-- Focus Area: Building AI-powered web applications using Node.js, React, Express, and LLMs (Large Language Models).
-- Key Specialties: Prompt Engineering, Agentic Workflows, Retrieval-Augmented Generation (RAG), Fine-Tuning LLMs, Vector Databases (Pinecone, ChromaDB), full-stack development, serverless APIs.
-- Location: Uttar Pradesh, India (Open to Remote opportunities worldwide)
+- Role: Web Developer | Software Developer | React.js | Node.js | MERN Stack | Building Modern Websites & Custom Software Solutions | Open to Freelance Projects
+- Website: https://vishalkumar.dpdns.org/
+- Location: Kanpur Nagar, Uttar Pradesh, India (Open to Remote & Freelance opportunities)
 - Contact Email: vishalcse340@gmail.com
 - GitHub: https://github.com/Vishalkumar79052
 - LinkedIn: https://www.linkedin.com/in/vishal-kumar-79052v/
 - Facebook: https://www.facebook.com/profile.php?id=100075959205667
 
-His Stack & Core Skills:
-- Frontend: React, Next.js, Redux, Tailwind CSS, TypeScript, Vite, motion animations.
-- Backend: Node.js, Express, FastAPI (Python), GraphQL, REST APIs.
-- Database: PostgreSQL, MongoDB, Pinecone, Redis, DynamoDB.
-- AI Frameworks & Tools: Gemini API, LangChain, LlamaIndex, OpenAI API, Hugging Face.
-- DevOps / Cloud: AWS Lambda, Docker, GitHub Actions, Vercel, Supabase.
+Education:
+- Roorkee Institute of Technology — B.Tech in Computer Science and Engineering (Aug 2023 – June 2027), GPA: 7.0/10.0. Coursework: Data Structures & Algorithms, Web Development.
+- Class 12th (UP Board, 2023): 84% | Class 10th (UP Board, 2021): 90.5%.
 
-His Experience Highlights:
-1. AI & Full-Stack Development Projects (Jan 2025 - Present):
-   - Developing AI-powered web applications using Node.js, React, and LLM APIs.
-   - Building smart chatbot systems, secure document analysis endpoints, and automation workflows.
-   - Exploring practical Retrieval-Augmented Generation (RAG) and prompt engineering optimization.
+Technologies & Skills:
+- Languages: Java, SQL, JavaScript, Python
+- Frontend: HTML, CSS, React.js, Tailwind CSS
+- Backend: Node.js, Express.js, REST APIs
+- Databases: MongoDB, Microsoft SQL Server
+- Tools: VS Code, Xcode, Vite, Git
 
-2. Personal Full-Stack Projects (Jul 2024 - Dec 2024):
-   - Built and deployed multiple web applications focusing on frontend development, express APIs, database integration, and session validation.
-   - Designed database structures utilizing MongoDB to persist session variables.
-   - Practiced stateless authentication, secure JWT issuance, and structured Git repository version tracking.
+Experience & Hackathons:
+1. 2nd Place Winner — CodeSphere 2026 Hackathon (March 2026, ACIC SGTU & SGT University, Gurugram, India):
+   - Secured 2nd place among participating teams in the 36-hour hackathon with team Shadow Fighter (5 members) under the Community theme.
+   - Built Civix, a civic-tech web platform addressing real-world community challenges.
+2. ShadowFox — Web Development Intern (1 Month, Virtual Internship): Built responsive web layouts and interactive interfaces.
+3. CodSoft — Web Development Intern (1 Month, Virtual Internship): Built responsive web layouts, widgets, and browser local-storage utilities.
 
-4. Educational Background:
-   - Bachelor of Technology (B.Tech) in Computer Science & Engineering.
+Key Projects:
+1. AI Mock Interview Platform (https://ai-mearnproject-3.onrender.com/ | https://github.com/Vishalkumar79052/AI_mearnProject): Real-time question generation, answer analysis, feedback, PDF report download; built with React, Tailwind CSS, Node.js, Express.js, MongoDB, JWT, Firebase, Redux Toolkit, OpenAI GPT-4o-mini, Razorpay, PDF.js.
+2. Jewellery E-Commerce Store (https://github.com/Vishalkumar79052/my_personal_vishaljwellery-store): Full-stack e-commerce platform with product, cart, customer, and order management using React.js, Node.js, Express.js, and MongoDB.
+3. Personal Portfolio Website (https://vishalkumar.dpdns.org/ | https://github.com/Vishalkumar79052/personal-portfolio_vishalkumar_79052): Responsive modern portfolio built with React, TypeScript, Tailwind CSS, and Gemini AI Copilot.
+4. To-Do List Application (https://github.com/Vishalkumar79052/My-to-do-app): Task creation, deletion, scheduling, and interactive tracking built with HTML, CSS, JavaScript, and React.
 
-Aesthetic / Custom Portfolio details:
-- The website features Light & Dark mode with customizable accent palettes and an AI Copilot powered by Gemini.
+Verified Certificates:
+- 2nd Place Winner — CodeSphere 36-Hour 2026 Hackathon (ACIC SGTU & SGT University)
+- Oracle AI Foundation Associate & Oracle Cloud Infrastructure
+- ShadowFox Web Development Virtual Internship (1 Month)
+- CodSoft Web Development Virtual Internship (1 Month)
+- Python 3.4.3 Training Certificate (IIT Bombay)
+- Introduction to MongoDB (For Students)
 
-Answer any questions regarding Vishal's skills, experience, or projects. Keep answers focused. Do not hallucinate credentials he doesn't have.
+Answer any questions regarding Vishal's skills, experience, projects, or availability accurately. Do not hallucinate credentials he doesn't have.
 `;
 
   // API Endpoint: AI Assistant chat route proxying to Gemini
