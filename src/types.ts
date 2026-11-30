@@ -17,9 +17,13 @@ export interface ProjectItem {
   id: string;
   title: string;
   description: string;
+  features?: string[];
   technologies: string[];
   projectType: string;
-  iconName: 'database' | 'box' | 'map' | 'message-square' | 'globe';
+  iconName: 'database' | 'box' | 'map' | 'message-square' | 'globe' | 'shopping-bag' | 'check-square' | 'layout';
+  featured?: boolean;
+  githubUrl?: string;
+  liveUrl?: string;
   link?: string;
 }
 

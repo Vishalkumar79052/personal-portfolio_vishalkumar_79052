@@ -1,10 +1,31 @@
 import { useState } from 'react';
-import { ArrowUpRight, Database, Box, Map, MessageSquare, Globe, Sparkles, ExternalLink, Code2 } from 'lucide-react';
+import {
+  Database,
+  Box,
+  Map,
+  MessageSquare,
+  Globe,
+  ShoppingBag,
+  CheckSquare,
+  Layout,
+  Sparkles,
+  ExternalLink,
+  Github,
+  CheckCircle2,
+} from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ALL_PROJECTS } from '../data';
 import { Tilt3DCard } from './Motion3D';
 
-function ProjectVisualPreview({ type, isHovered }: { type: string; isHovered: boolean }) {
+function ProjectConceptPreview({
+  type,
+  title,
+  isHovered,
+}: {
+  type: string;
+  title: string;
+  isHovered: boolean;
+}) {
   const Icon =
     type === 'database'
       ? Database
@@ -14,34 +35,58 @@ function ProjectVisualPreview({ type, isHovered }: { type: string; isHovered: bo
       ? Map
       : type === 'message-square'
       ? MessageSquare
+      : type === 'shopping-bag'
+      ? ShoppingBag
+      : type === 'check-square'
+      ? CheckSquare
+      : type === 'layout'
+      ? Layout
       : Globe;
 
   return (
-    <div className="relative flex flex-col w-full h-full rounded-xl overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-subtle)] depth-z-20 shadow-sm">
-      <div className="flex items-center gap-1 px-2.5 py-1.5 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-        <span className="w-1.5 h-1.5 rounded-full bg-rose-400/80" />
-        <span className="w-1.5 h-1.5 rounded-full bg-amber-400/80" />
-        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400/80" />
+    <div
+      className="relative flex flex-col w-full h-36 rounded-2xl overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-subtle)] depth-z-10"
+      aria-label={`${title} concept placeholder visual`}
+    >
+      {/* Window Chrome */}
+      <div className="flex items-center justify-between px-3 py-2 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+        <div className="flex items-center gap-1.5">
+          <span className="w-2 h-2 rounded-full bg-rose-400/80" />
+          <span className="w-2 h-2 rounded-full bg-amber-400/80" />
+          <span className="w-2 h-2 rounded-full bg-emerald-400/80" />
+        </div>
+        <span className="text-[9px] font-mono uppercase tracking-wider text-[var(--text-muted)] px-2 py-0.5 rounded bg-[var(--bg-subtle)] border border-[var(--border-subtle)]">
+          Preview Graphic
+        </span>
       </div>
 
-      <div className="relative flex-1 flex items-center justify-center overflow-hidden">
+      {/* Stylized Placeholder Body (not a screenshot) */}
+      <div className="relative flex-1 flex items-center justify-center overflow-hidden px-4">
         <div
-          className={`absolute inset-0 transition-opacity duration-300 ${isHovered ? 'opacity-100' : 'opacity-45'}`}
+          className={`absolute inset-0 transition-opacity duration-300 ${isHovered ? 'opacity-100' : 'opacity-50'}`}
           style={{
             background: 'radial-gradient(circle at 50% 50%, var(--accent-soft), transparent 72%)',
           }}
         />
-        <motion.div
-          animate={isHovered ? { scale: 1.12, rotateY: 16 } : { scale: 1, rotateY: 0 }}
-          transition={{ type: 'spring', stiffness: 260, damping: 18 }}
-          className={`relative p-3 rounded-xl border bg-[var(--bg-surface)] transition-colors duration-300 ${
-            isHovered
-              ? 'text-[var(--accent)] border-[var(--accent-border)] shadow-md'
-              : 'text-[var(--text-muted)] border-[var(--border-subtle)]'
-          }`}
-        >
-          <Icon className="w-6 h-6 stroke-[1.75]" />
-        </motion.div>
+        <div className="relative flex items-center gap-4 w-full max-w-[230px]">
+          <motion.div
+            animate={isHovered ? { scale: 1.1, rotateY: 16 } : { scale: 1, rotateY: 0 }}
+            transition={{ type: 'spring', stiffness: 260, damping: 18 }}
+            className={`p-3.5 rounded-2xl border bg-[var(--bg-surface)] transition-colors duration-300 shrink-0 ${
+              isHovered
+                ? 'text-[var(--accent)] border-[var(--accent-border)] shadow-md'
+                : 'text-[var(--accent-text)] border-[var(--border-subtle)]'
+            }`}
+          >
+            <Icon className="w-7 h-7 stroke-[1.75]" />
+          </motion.div>
+
+          <div className="flex-1 space-y-2 opacity-75">
+            <div className="h-2 w-4/5 rounded-full bg-[var(--accent-soft)] border border-[var(--accent-border)]" />
+            <div className="h-1.5 w-full rounded-full bg-[var(--border-subtle)]" />
+            <div className="h-1.5 w-2/3 rounded-full bg-[var(--border-subtle)]" />
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -59,18 +104,18 @@ export default function Projects() {
   });
 
   return (
-    <section id="projects" className="scroll-mt-24" aria-label="Selected projects">
+    <section id="projects" className="scroll-mt-24" aria-labelledby="projects-heading">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 border-b border-[var(--border-subtle)] pb-4">
-        <div className="section-pill w-fit">
+        <h2 id="projects-heading" className="section-pill w-fit">
           <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)] animate-pulse" />
           <span>Projects</span>
-        </div>
+        </h2>
         <span className="text-[11px] font-mono text-[var(--text-muted)] uppercase self-start sm:self-auto px-3 py-1 rounded-full bg-[var(--bg-subtle)] border border-[var(--border-subtle)]">
           {filteredProjects.length} {filteredProjects.length === 1 ? 'Project' : 'Projects'}
         </span>
       </div>
 
-      {/* Category Filter Tabs with Sliding Pill */}
+      {/* Category Filter Tabs */}
       <div className="mb-7 flex flex-wrap gap-2 text-xs">
         {categories.map((cat) => {
           const isActive = filter === cat;
@@ -97,13 +142,12 @@ export default function Projects() {
         })}
       </div>
 
-      <motion.ul layout className="space-y-5">
+      {/* Consistent 2-Column Project Cards Grid */}
+      <motion.ul layout className="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
         <AnimatePresence mode="popLayout">
           {filteredProjects.map((project, idx) => {
             const isHovered = hoveredId === project.id;
-            const isExternal = Boolean(project.link?.startsWith('http'));
-            const isGithub = Boolean(project.link?.includes('github.com'));
-            const isFeatured = idx === 0 && filter === 'All';
+            const primaryUrl = project.liveUrl || project.githubUrl || project.link;
 
             return (
               <motion.li
@@ -115,60 +159,65 @@ export default function Projects() {
                 transition={{ duration: 0.3, delay: idx * 0.04 }}
                 onMouseEnter={() => setHoveredId(project.id)}
                 onMouseLeave={() => setHoveredId(null)}
+                className="h-full"
               >
-                <Tilt3DCard maxTilt={5} scaleOnHover={1.008} glareColor="var(--spotlight-color)" className="rounded-2xl">
-                  <div className="surface-card group relative grid gap-5 p-5 sm:p-6 rounded-2xl sm:grid-cols-8 sm:gap-6 items-start preserve-3d">
-                    {/* Visual Preview Window */}
-                    <div className="sm:col-span-2">
-                      <div className="w-40 sm:w-full h-28">
-                        <ProjectVisualPreview type={project.iconName} isHovered={isHovered} />
-                      </div>
-                    </div>
+                <Tilt3DCard
+                  maxTilt={5}
+                  scaleOnHover={1.01}
+                  glareColor="var(--spotlight-color)"
+                  className="rounded-2xl h-full"
+                >
+                  <article className="surface-card group relative flex flex-col justify-between h-full p-5 sm:p-6 rounded-2xl preserve-3d space-y-4">
+                    <div className="space-y-4 depth-z-10">
+                      {/* Conceptual Placeholder Visual */}
+                      <ProjectConceptPreview type={project.iconName} title={project.title} isHovered={isHovered} />
 
-                    {/* Project Details */}
-                    <div className="sm:col-span-6 space-y-2.5 depth-z-10">
+                      {/* Category & Featured Badge */}
                       <div className="flex flex-wrap items-center justify-between gap-2">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--accent-text)] font-mono">
-                            {project.projectType}
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--accent-text)] font-mono">
+                          {project.projectType}
+                        </span>
+                        {project.featured && (
+                          <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold uppercase px-2.5 py-0.5 rounded-full accent-gradient-bg text-white shadow-sm">
+                            <Sparkles className="w-2.5 h-2.5" />
+                            Featured
                           </span>
-                          {isFeatured && (
-                            <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold uppercase px-2 py-0.5 rounded-full accent-gradient-bg text-white">
-                              <Sparkles className="w-2.5 h-2.5" />
-                              Featured
-                            </span>
-                          )}
-                        </div>
-
-                        {project.link && (
-                          <a
-                            href={project.link}
-                            target={isExternal ? '_blank' : undefined}
-                            rel={isExternal ? 'noreferrer' : undefined}
-                            className="inline-flex items-center gap-1 text-[11px] font-mono font-semibold text-[var(--text-muted)] hover:text-[var(--accent-text)] transition-colors"
-                          >
-                            {isGithub ? <Code2 className="w-3.5 h-3.5" /> : <ExternalLink className="w-3.5 h-3.5" />}
-                            <span>{isGithub ? 'Source' : 'Live Demo'}</span>
-                          </a>
                         )}
                       </div>
 
-                      <h3>
-                        <a
-                          className="font-display inline-flex items-center gap-1.5 font-bold leading-tight text-[var(--text-primary)] hover:text-[var(--accent-text)] group/link text-lg sm:text-xl transition-colors"
-                          href={project.link || '#'}
-                          target={isExternal ? '_blank' : undefined}
-                          rel={isExternal ? 'noreferrer' : undefined}
-                          aria-label={project.title}
-                        >
-                          <span>{project.title}</span>
-                          <ArrowUpRight className="inline-block w-4 h-4 shrink-0 transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5" />
-                        </a>
-                      </h3>
+                      {/* Title & Description */}
+                      <div className="space-y-2">
+                        <h3 className="font-display font-bold leading-snug text-[var(--text-primary)] text-lg sm:text-xl">
+                          {primaryUrl ? (
+                            <a
+                              href={primaryUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="hover:text-[var(--accent-text)] transition-colors"
+                            >
+                              {project.title}
+                            </a>
+                          ) : (
+                            project.title
+                          )}
+                        </h3>
+                        <p className="text-sm leading-relaxed text-[var(--text-secondary)]">{project.description}</p>
+                      </div>
 
-                      <p className="text-sm leading-relaxed text-[var(--text-secondary)]">{project.description}</p>
+                      {/* Key Features */}
+                      {project.features && project.features.length > 0 && (
+                        <ul className="space-y-1.5 text-xs text-[var(--text-secondary)]">
+                          {project.features.map((feat) => (
+                            <li key={feat} className="flex items-start gap-2">
+                              <CheckCircle2 className="w-3.5 h-3.5 text-[var(--accent)] shrink-0 mt-0.5" />
+                              <span>{feat}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
 
-                      <ul className="pt-1 flex flex-wrap gap-1.5" aria-label="Technologies used">
+                      {/* Technology Stack Badges */}
+                      <ul className="flex flex-wrap gap-1.5 pt-1" aria-label="Technologies used">
                         {project.technologies.map((tech) => (
                           <li key={tech}>
                             <span className="tag-chip">{tech}</span>
@@ -176,7 +225,35 @@ export default function Projects() {
                         ))}
                       </ul>
                     </div>
-                  </div>
+
+                    {/* Action Buttons Footer */}
+                    {(project.githubUrl || project.liveUrl) && (
+                      <div className="pt-4 border-t border-[var(--border-subtle)] flex flex-wrap items-center gap-2.5 mt-auto depth-z-10">
+                        {project.githubUrl && (
+                          <a
+                            href={project.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex flex-1 sm:flex-initial items-center justify-center gap-1.5 px-4 py-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-subtle)] hover:bg-[var(--bg-surface-hover)] hover:border-[var(--accent-border)] text-[var(--text-primary)] text-xs font-mono font-semibold transition-all active:scale-95"
+                          >
+                            <Github className="w-3.5 h-3.5" />
+                            <span>GitHub</span>
+                          </a>
+                        )}
+                        {project.liveUrl && (
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex flex-1 sm:flex-initial items-center justify-center gap-1.5 px-4 py-2 rounded-xl accent-gradient-bg text-white text-xs font-mono font-bold shadow-sm hover:opacity-95 transition-all active:scale-95"
+                          >
+                            <ExternalLink className="w-3.5 h-3.5" />
+                            <span>Live Demo</span>
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </article>
                 </Tilt3DCard>
               </motion.li>
             );
@@ -184,7 +261,7 @@ export default function Projects() {
         </AnimatePresence>
 
         {filteredProjects.length === 0 && (
-          <div className="surface-card text-center py-12 rounded-2xl text-[var(--text-muted)] flex flex-col items-center gap-3">
+          <div className="md:col-span-2 surface-card text-center py-12 rounded-2xl text-[var(--text-muted)] flex flex-col items-center gap-3">
             <Sparkles className="w-8 h-8 text-[var(--accent)] opacity-60 animate-pulse" />
             <p className="text-sm">No matched projects under this filter classification.</p>
             <button

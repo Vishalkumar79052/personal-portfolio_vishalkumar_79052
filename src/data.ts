@@ -82,48 +82,96 @@ export const ALL_EXPERIENCES: ExperienceItem[] = [
 export const ALL_PROJECTS: ProjectItem[] = [
   {
     id: "ai-interview-project",
-    title: "AI-Based Mock Interview Platform",
-    description: "An AI mock interview system featuring real-time question generation, response analysis, performance feedback, and downloadable feedback reports in PDF format.",
-    technologies: ["React", "Express.js", "Node.js", "MongoDB", "Tailwind CSS", "Gemini API", "PDF Generation"],
+    title: "AI Mock Interview Platform",
+    description:
+      "Developed an AI-based mock interview platform to help users practice and improve interview skills.",
+    features: [
+      "Real-time interview question generation.",
+      "Answer analysis and performance feedback.",
+      "PDF report generation and download.",
+      "Responsive full-stack application."
+    ],
+    technologies: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST APIs",
+      "JWT",
+      "Firebase",
+      "Redux Toolkit",
+      "OpenAI GPT-4o-mini",
+      "Razorpay",
+      "PDF.js"
+    ],
     projectType: "Full-Stack AI Application",
     iconName: "message-square",
-    link: "https://ai-mearnproject-3.onrender.com"
+    featured: true,
+    githubUrl: "https://github.com/Vishalkumar79052/AI_mearnProject",
+    liveUrl: "https://ai-mearnproject-3.onrender.com/"
   },
   {
-    id: "workout-project",
-    title: "Workout Routine & Task Scheduler",
-    description: "A comprehensive fitness planner integrating custom task scheduler logic to structure workout sets, intervals, and notifications for frictionless routine management.",
-    technologies: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "MongoDB"],
-    projectType: "Backend & Orchestration",
-    iconName: "box",
-    link: "https://github.com/Vishalkumar79052/MyWorkout"
+    id: "jewellery-ecommerce-store",
+    title: "Jewellery E-Commerce Store",
+    description:
+      "Developed a full-stack jewellery e-commerce platform to showcase and manage jewellery products online.",
+    features: [
+      "Product management.",
+      "Shopping cart.",
+      "Customer management.",
+      "Order processing.",
+      "Responsive desktop and mobile interfaces.",
+      "REST API integration with MongoDB."
+    ],
+    technologies: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    projectType: "Full-Stack E-Commerce",
+    iconName: "shopping-bag",
+    githubUrl: "https://github.com/Vishalkumar79052/my_personal_vishaljwellery-store"
+  },
+  {
+    id: "personal-portfolio-website",
+    title: "Personal Portfolio Website",
+    description:
+      "Developed a responsive personal portfolio website to showcase professional skills, projects, and career achievements.",
+    features: [
+      "Personal introduction.",
+      "Technical skills.",
+      "Project highlights.",
+      "Contact information.",
+      "Social media and GitHub integration.",
+      "Responsive modern UI."
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "React.js"],
+    projectType: "Frontend Web Application",
+    iconName: "layout",
+    githubUrl: "https://github.com/Vishalkumar79052/personal-portfolio_vishalkumar_79052",
+    liveUrl: "https://vishalkumar.dpdns.org/"
   },
   {
     id: "todo-list-app",
-    title: "To-Do OS Desktop Sandbox",
-    description: "Interactive, system-styled To-Do application built with a scheduler, simulated file explorer, and fully-featured text editor overlay.",
-    technologies: ["HTML", "CSS", "JavaScript", "React", "State Persistence"],
-    projectType: "Front-End Analytics",
-    iconName: "database",
-    link: "https://github.com/Vishalkumar79052/My-to-do-app"
-  },
-  {
-    id: "shared-calculator",
-    title: "Globally Shared Sync Calculator",
-    description: "A collaborative desktop calculator featuring synchronized real-time state calculation supporting multi-user sessions concurrently.",
-    technologies: ["HTML", "CSS", "JavaScript", "Live Sync"],
-    projectType: "Backend Utility Middleware",
-    iconName: "globe",
-    link: "https://github.com/Vishalkumar79052/calculator"
-  },
-  {
-    id: "mumbai-indians-team",
-    title: "Mumbai Indians Team Fanpage",
-    description: "A responsive team ledger platform loaded with player profiles, 2025 scorecards, played match stats, schedules, and fan engagement layouts.",
-    technologies: ["HTML", "CSS", "Tailwind CSS", "JavaScript"],
-    projectType: "Front-End Analytics",
-    iconName: "map",
-    link: "https://creative-queijadas-cf0897.netlify.app/"
+    title: "To-Do List Application",
+    description:
+      "Developed a task management application with features like task creation, deletion, and scheduling.",
+    features: [
+      "Task creation.",
+      "Task deletion.",
+      "Task scheduling.",
+      "Interactive task tracking."
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "React"],
+    projectType: "Frontend Application",
+    iconName: "check-square",
+    githubUrl: "https://github.com/Vishalkumar79052/My-to-do-app"
   }
 ];
 
