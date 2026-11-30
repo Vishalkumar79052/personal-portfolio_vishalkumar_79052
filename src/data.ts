@@ -28,20 +28,54 @@ export const JOSH_STATS: StatItem[] = [
 
 export const ALL_EXPERIENCES: ExperienceItem[] = [
   {
-    id: "ai-fullstack-dev-projects",
-    period: "Aug 2023 — Present",
-    role: "B.Tech in Computer Science & Engineering",
-    company: "Roorkee Institute of Technology",
-    description: "Focusing on core coursework including Data Structures & Algorithms, Web Development, and Machine Learning Basics. Actively building industry-aligned projects utilizing full-stack and AI technologies.",
-    technologies: ["Data Structures", "Algorithms", "Web Development", "Machine Learning", "Vite + React"]
+    id: "codesphere-2026-hackathon",
+    period: "March 2026",
+    role: "2nd Place Winner — CodeSphere 2026 Hackathon",
+    company: "ACIC SGTU and SGT University",
+    location: "Gurugram, India",
+    type: "36-Hour Hackathon",
+    badge: "2nd Place Winner",
+    featured: true,
+    description:
+      "Secured 2nd place among participating teams at the 36-hour CodeSphere 2026 Hackathon by developing Civix, a civic-tech web platform addressing real-world community challenges.",
+    highlights: [
+      "Secured 2nd place among participating teams at the 36-hour CodeSphere 2026 Hackathon.",
+      "Collaborated with a team of five members named Shadow Fighter.",
+      "Developed Civix, a civic-tech web platform focused on addressing real-world community challenges through technology.",
+      "Worked on rapid prototyping, full-stack web development, problem-solving and project presentation.",
+      "Demonstrated teamwork and agile development practices under strict time constraints."
+    ],
+    technologies: ["Full-Stack Web Development", "Rapid Prototyping", "Agile Practices"]
   },
   {
-    id: "personal-fullstack-projects",
-    period: "Virtual Internships (2024)",
+    id: "shadowfox-internship",
+    period: "1 Month",
     role: "Web Development Intern",
-    company: "Shadowfox / CodSoft",
-    description: "Designed resilient web interfaces, integrated browser storage APIs, and constructed clean responsive page layouts during highly collaborative virtual web development programs.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "React.js"]
+    company: "ShadowFox",
+    type: "Virtual Internship",
+    description:
+      "Completed a one-month virtual internship in web development focused on responsive layouts and interactive user experiences.",
+    highlights: [
+      "Completed a one-month virtual internship in web development.",
+      "Built responsive web layouts and optimized user flows.",
+      "Implemented interactive JavaScript interfaces using collaborative version control workflows."
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Responsive UI"]
+  },
+  {
+    id: "codsoft-internship",
+    period: "1 Month",
+    role: "Web Development Intern",
+    company: "CodSoft",
+    type: "Virtual Internship",
+    description:
+      "Completed a one-month virtual internship in web development focused on building responsive pages, web utilities, and client-side state persistence.",
+    highlights: [
+      "Completed a one-month virtual internship in web development.",
+      "Built responsive web layouts, page widgets, and web utilities.",
+      "Integrated user state persistence through native browser local storage."
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Local Storage"]
   }
 ];
 

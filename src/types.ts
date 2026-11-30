@@ -4,7 +4,12 @@ export interface ExperienceItem {
   role: string;
   company: string;
   companyUrl?: string;
+  location?: string;
+  type?: string;
+  badge?: string;
+  featured?: boolean;
   description: string;
+  highlights?: string[];
   technologies: string[];
 }
 
